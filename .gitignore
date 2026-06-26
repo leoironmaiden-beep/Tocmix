@@ -1,0 +1,122 @@
+# =============================================================================
+# Fiscal Tocmix — .gitignore
+# =============================================================================
+
+# Dependencies
+node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Testing
+/coverage
+
+# Next.js
+/.next/
+/out/
+/build
+
+# Production
+dist/
+
+# Misc
+.DS_Store
+Thumbs.db
+*.pem
+*.swp
+*.swo
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Environment (NUNCA subir .env com dados sensíveis)
+.env
+.env.local
+.env.*.local
+.env.production
+.env.production.local
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Logs
+*.log
+dev.log
+server.log
+watchdog.log
+
+# Database (SQLite — não subir o arquivo de banco)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+db/*.db
+prisma/*.db
+
+# Cache
+.cache/
+.turbo/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Skills e examples (não fazem parte do app)
+/skills/
+/examples/
+/mini-services/
+
+# Arquivos de teste/screenshot (não subir para produção)
+/tool-results/
+/screenshots/
+/download/
+/upload/
+/agent-ctx/
+
+# Screenshots soltos na raiz
+screenshot*.png
+verify*.png
+diagnose*.png
+cnpja-*.png
+final-*.png
+z-only-screen.png
+playwright-test.png
+calculator-screenshot.png
+light-theme-*.png
+modern-theme-*.png
+fresh-*.png
+qa-*.png
+scan-*.png
+tab-*.png
+audit-*.png
+v-*.json
+theme-preview-*.png
+
+# Scripts de manutenção do sandbox (não necessários em produção)
+keep-alive.sh
+ensure-server.sh
+watchdog.sh
+start-server.sh
+
+# Config local
+.claude
+.z-ai-config
+local-*
+prompt
+test

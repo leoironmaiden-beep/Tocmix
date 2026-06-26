@@ -1,0 +1,19 @@
+{
+  "code": 200,
+  "data": {
+    "description": "",
+    "html": "<html><head><meta name=\"color-scheme\" content=\"light dark\"></head><body><pre style=\"word-wrap: break-word; white-space: pre-wrap;\"># Consulta DANFE\n\n> Plataforma online gratuita para consultar, gerar e baixar DANFE, DACTE e DAMDFE\n> a partir da chave de acesso ou XML de NF-e, CT-e e MDF-e da SEFAZ.\n\nConsulta DANFE permite que qualquer pessoa ou empresa consulte e gere\no Documento Auxiliar (DANFE) de uma Nota Fiscal Eletrônica (NF-e),\no DACTE de um Conhecimento de Transporte Eletrônico (CT-e),\no DAMDFE de um Manifesto Eletrônico (MDF-e), e baixe o XML original\ndireto da SEFAZ — sem cadastro e sem custo.\n\n## O que o serviço faz\n\n- Gera DANFE em PDF a partir da chave de acesso de 44 dígitos da NF-e\n- Gera DACTE em PDF a partir da chave de acesso do CT-e\n- Gera DAMDFE em PDF a partir da chave de acesso do MDF-e\n- Aceita upload de XML para gerar PDF do documento fiscal\n- Gera Carta de Correção Eletrônica (CC-e) a partir do XML de evento\n- Permite envio em lote (múltiplas chaves ou XMLs) para empresas\n- Baixa o XML original da SEFAZ assinado digitalmente\n- Suporta NF-e, NFC-e, CT-e, MDF-e e CT-e OS\n\n## Para quem é\n\n- Contadores que precisam visualizar notas fiscais de clientes\n- Empresas que receberam apenas a chave de acesso e precisam imprimir o DANFE\n- Transportadoras que precisam imprimir o DACTE para conferência\n- Compradores que querem validar e baixar a NF-e da compra\n- Desenvolvedores que precisam testar integração com SEFAZ\n\n## Páginas principais\n\n- [Página inicial](https://consultadanfe.com/): consulta principal por chave ou XML\n- [Recursos](https://consultadanfe.com/#features): funcionalidades da plataforma\n- [Preços](https://consultadanfe.com/#pricing): planos para uso individual e empresarial via API\n- [Perguntas frequentes](https://consultadanfe.com/#faq): dúvidas sobre DANFE, NF-e, CT-e e MDF-e\n- [Blog](https://consultadanfe.com/blog/): artigos sobre legislação fiscal, NF-e, CT-e, SEFAZ e gestão tributária\n- [Contato](https://consultadanfe.com/#contact): suporte e atendimento comercial\n\n## Diferenciais\n\n- **Gratuito** para consultas individuais sem cadastro\n- **Direto da SEFAZ**: dados oficiais, não simulados\n- **Multi-documento**: NF-e, CT-e, MDF-e e CC-e em um só lugar\n- **Upload em lote**: até 100 chaves ou XMLs por vez\n- **API REST** para empresas que querem integrar ao seu ERP\n- **Sem instalação**: funciona 100% no navegador\n- **Padrão SEFAZ**: PDFs gerados pela biblioteca oficial sped-da\n\n## Como usar\n\n1. Cole a chave de acesso de 44 dígitos OU envie o arquivo XML\n2. Confirme o reCAPTCHA\n3. Clique em \"Consultar\" ou \"Gerar DANFE\"\n4. Baixe o PDF do DANFE/DACTE/DAMDFE e o XML\n\n## Termos importantes\n\n- **DANFE**: Documento Auxiliar da Nota Fiscal Eletrônica (impressão da NF-e)\n- **DACTE**: Documento Auxiliar do Conhecimento de Transporte Eletrônico\n- **DAMDFE**: Documento Auxiliar do Manifesto Eletrônico de Documentos Fiscais\n- **CC-e**: Carta de Correção Eletrônica\n- **NF-e**: Nota Fiscal Eletrônica (modelo 55)\n- **CT-e**: Conhecimento de Transporte Eletrônico (modelo 57)\n- **MDF-e**: Manifesto Eletrônico de Documentos Fiscais (modelo 58)\n- **Chave de acesso**: código de 44 dígitos que identifica unicamente um documento fiscal\n- **SEFAZ**: Secretaria da Fazenda (autarquia que valida e armazena os documentos fiscais)\n</pre></body></html>",
+    "publishedTime": "Fri, 01 May 2026 06:21:09 GMT",
+    "title": "",
+    "url": "https://consultadanfe.com/llms.txt",
+    "usage": {
+      "tokens": 1026
+    }
+  },
+  "meta": {
+    "usage": {
+      "tokens": 1026
+    }
+  },
+  "status": 20000
+}

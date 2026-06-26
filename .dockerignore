@@ -1,0 +1,66 @@
+# Build artifacts
+.next/
+node_modules/
+out/
+dist/
+
+# Dependencies
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Database
+*.db
+*.db-journal
+db/*.db
+prisma/*.db
+
+# Logs
+*.log
+dev.log
+server.log
+watchdog.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
+.turbo/
+
+# Screenshots e arquivos de teste
+*.png
+screenshot*.png
+verify*.png
+download/
+tool-results/
+upload/
+agent-ctx/
+screenshots/
+
+# Skills e examples (não fazem parte do app)
+skills/
+examples/
+mini-services/
+
+# Project metadata
+worklog.md
+keep-alive.sh
+ensure-server.sh
+watchdog.sh
+start-server.sh
+diagnose-*.png
+cnpja-*.png
+final-*.png
